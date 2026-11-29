@@ -52,12 +52,13 @@ text, tspan {white-space: pre;}
 <tspan x="390" y="110" class="cc">. </tspan><tspan class="key">Kernel</tspan>:<tspan class="cc"> ...................... </tspan><tspan class="value">Data Science, AI/ML &amp; GenAI</tspan>
 <tspan x="390" y="130" class="cc">. </tspan><tspan class="key">IDE</tspan>:<tspan class="cc"> .......................... </tspan><tspan class="value">VS Code, Jupyter, Power BI</tspan>
 <tspan x="390" y="150" class="cc">. </tspan>
-<tspan x="390" y="170" class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Programming</tspan>:<tspan class="cc"> ........... </tspan><tspan class="value">Python, SQL, JavaScript</tspan>
-<tspan x="390" y="190" class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Computer</tspan>:<tspan class="cc"> ........ </tspan><tspan class="value">HTML, CSS, DAX, PySpark, YAML</tspan>
-<tspan x="390" y="210" class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Real</tspan>:<tspan class="cc"> .................... </tspan><tspan class="value">English, Urdu, Kashmiri</tspan>
-<tspan x="390" y="230" class="cc">. </tspan>
-<tspan x="390" y="250" class="cc">. </tspan><tspan class="key">Hobbies</tspan>.<tspan class="key">Software</tspan>:<tspan class="cc"> ............ </tspan><tspan class="value">Algo Trading, Local AI, RAG</tspan>
-<tspan x="390" y="270" class="cc">. </tspan><tspan class="key">Hobbies</tspan>.<tspan class="key">Hardware</tspan>:<tspan class="cc"> ................... </tspan><tspan class="value">Self-Hosting, Home Gym</tspan>
+<tspan x="390" y="170" class="cc">. </tspan><tspan class="key">Languages</tspan>:<tspan class="cc"> .......................................... </tspan><tspan class="value">Python, SQL</tspan>
+<tspan x="390" y="190" class="cc">. </tspan><tspan class="key">Programming</tspan>:<tspan class="cc"> .. </tspan><tspan class="value">Data Structures, Algorithms, OOP, Problem-Solving</tspan>
+<tspan x="390" y="210" class="cc">. </tspan><tspan class="key">Databases</tspan>:<tspan class="cc"> ........................................... </tspan><tspan class="value">MySQL, SQL</tspan>
+<tspan x="390" y="230" class="cc">. </tspan><tspan class="key">Frameworks &amp; Libraries</tspan>:<tspan class="cc"> .. </tspan><tspan class="value">Pandas, NumPy, Scikit-learn, Streamlit</tspan>
+<tspan x="390" y="250" class="cc">. </tspan><tspan class="key">Machine Learning</tspan>:<tspan class="cc"> .. </tspan><tspan class="value">Regression, Classification, Feature Engineering, Predictive Modeling</tspan>
+<tspan x="390" y="270" class="cc">. </tspan><tspan class="key">Generative AI</tspan>:<tspan class="cc"> .................... </tspan><tspan class="value">LLMs, RAG, Prompt Engineering</tspan>
+<tspan x="390" y="290" class="cc">. </tspan><tspan class="key">Tools</tspan>:<tspan class="cc"> ................... </tspan><tspan class="value">Git, GitHub, Power BI, Microsoft Excel</tspan>
 <tspan x="390" y="310">- Contact</tspan> -——————————————————————————————————————————————-—-
 <tspan x="390" y="330" class="cc">. </tspan><tspan class="key">Location</tspan>:<tspan class="cc"> .............................. </tspan><tspan class="value">Srinagar, Kashmir</tspan>
 <tspan x="390" y="350" class="cc">. </tspan><tspan class="key">GitHub</tspan>:<tspan class="cc"> .............................. </tspan><tspan class="value">github.com/Umer2900</tspan>
