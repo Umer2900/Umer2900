@@ -5,6 +5,8 @@ on:
   push:
     branches:
       - main
+    paths-ignore:
+      - 'README.md'
   schedule:
     - cron: "0 4 * * *"
 
@@ -42,9 +44,10 @@ jobs:
 
       - name: Commit
         run: |-
-          git add .
-          git diff
           git config --global user.email "github-actions-bot@umer2900.github.io"
           git config --global user.name "Umer2900/GitHub-Actions-Bot"
+          git add .
+          git diff
           git commit -m "Updated README" -a || echo "No changes to commit"
+          git pull --rebase origin main
           git push
